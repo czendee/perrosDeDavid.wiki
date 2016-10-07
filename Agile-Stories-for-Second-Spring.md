@@ -65,12 +65,12 @@ For each of the perro activities:
     perro4
          URL http://www.cartoonizemypet.com/builder/?view=shape&animal=dogs&pet=american-pitbull-terrier
 
-+
 
 •As a dog trainer in the Videos screen 
-  I want to be able to see three buttons , each for a video
 
+  I want to be able to see three buttons , each for a video
  so that I can click on each button and go to a 
+
        onClick ir a MiWebVideo01Activity
        onClick ir a MiWebVideo02Activity
        onClick ir a MiWebVideo03Activity
